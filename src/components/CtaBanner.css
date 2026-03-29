@@ -1,0 +1,77 @@
+.cta-banner {
+  background: linear-gradient(135deg, #1A1612 0%, #2D2318 50%, #1A1612 100%);
+  padding: 7rem 8vw;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.cta-banner::before {
+  content: '';
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  width: 600px; height: 600px;
+  background: radial-gradient(circle, rgba(201,168,76,0.12) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.cta-banner h2 {
+  font-family: var(--serif);
+  font-size: clamp(2.5rem, 5vw, 4.5rem);
+  font-weight: 300;
+  color: var(--cream);
+  line-height: 1.15;
+  margin-bottom: 1.5rem;
+  position: relative;
+}
+.cta-banner h2 em { font-style: italic; color: var(--gold); }
+
+.cta-banner p {
+  color: rgba(250,247,242,0.55);
+  font-size: 0.9rem;
+  max-width: 500px;
+  margin: 0 auto 3rem;
+  line-height: 1.8;
+  position: relative;
+}
+
+.cta-actions {
+  display: flex;
+  gap: 1.2rem;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.btn-light {
+  background: var(--gold);
+  color: var(--cream);
+  border: none;
+  padding: 1.1rem 2.8rem;
+  font-family: var(--sans);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  cursor: none;
+  transition: background 0.3s;
+}
+.btn-light:hover { background: var(--gold-light); }
+
+.btn-outline-light {
+  background: transparent;
+  color: rgba(250,247,242,0.7);
+  border: 1px solid rgba(201,168,76,0.4);
+  padding: 1.1rem 2.4rem;
+  font-family: var(--sans);
+  font-size: 0.72rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  cursor: none;
+  transition: all 0.3s;
+}
+.btn-outline-light:hover { border-color: var(--gold); color: var(--gold); }
+
+@media (max-width: 768px) {
+  .cta-actions { flex-direction: column; }
+}
