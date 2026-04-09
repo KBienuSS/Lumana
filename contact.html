@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="../images/icon.png">
+  <title>Kontakt — Lumana Events</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Outfit:wght@200;300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="./css/global.css" />
+  <link rel="stylesheet" href="./css/contact_styles.css" />
+</head>
+<body>
+
+<!-- ── HEADER ── -->
+<header id="header">
+    <a href="index.html"><img src="../images/logo1.png" alt="Lumana Events" class="logo-img" /></a>
+    <nav>
+        <ul>
+            <li><a href="about.html">O nas</a></li>
+            <li><a href="realizations.html">Realizacje</a></li>
+            <li><a href="index.html#catalog">Katalog</a></li>
+            <li><a href="sets.html">Pakiety</a></li>
+            <li><a href="prices.html">Cennik</a></li>
+            <li><a href="rules.html">Zasady rezerwacji</a></li>
+            <li><a href="contact.html" class="nav-cta">Kontakt</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="page-hero">
+  <div class="hdl hdl-1"></div><div class="hdl hdl-2"></div>
+  <div class="hdl hdl-3"></div><div class="hdl hdl-4"></div>
+  <p class="page-hero-tag">Lumana Events · Kontakt</p>
+  <h1>Napisz do <em>nas</em></h1>
+  <p class="page-hero-sub">Masz pytanie, chcesz sprawdzić dostępność lub po prostu porozmawiać o swoim wymarzonym evencie? Jesteśmy tu dla Ciebie.</p>
+</section>
+
+<section class="contact-section">
+
+  <!-- LEFT -->
+  <div class="contact-info reveal">
+    <span class="info-label">Skontaktuj się</span>
+    <h2 class="info-heading">Porozmawiajmy<br />o Twoim <em>evencie</em></h2>
+    <div class="info-divider"></div>
+    <p class="info-desc">Działamy na terenie całej Polski. Baza: Gdów / Wieliczka, woj. Małopolskie. Chętnie przyjedziemy do Ciebie — zapytaj o wycenę transportu.</p>
+    <div class="contact-cards">
+      <div class="contact-card">
+        <div class="cc-icon"><i class="fas fa-envelope"></i></div>
+        <div>
+          <p class="cc-label">Email</p>
+          <p class="cc-value"><a href="mailto:kontakt@lumanaevents.pl">kontakt@lumanaevents.pl</a></p>
+        </div>
+      </div>
+    </div>
+    <div class="social-row">
+      <a href="#" class="social-btn"><i class="fab fa-instagram"></i></a>
+      <a href="#" class="social-btn"><i class="fab fa-facebook-f"></i></a>
+      <a href="#" class="social-btn"><i class="fab fa-tiktok"></i></a>
+    </div>
+  </div>
+
+  <!-- RIGHT — formularz -->
+  <div class="contact-form-wrap reveal rd1">
+    <div id="form-content">
+      <h3 class="form-title">Formularz zapytania</h3>
+      <p class="form-subtitle">Wypełnij formularz, a odezwiemy się w ciągu 24 godzin. Im więcej szczegółów podasz, tym szybciej przygotuję wycenę.</p>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="fname">Imię i nazwisko</label>
+          <input type="text" id="fname" placeholder="Anna Kowalska" />
+        </div>
+        <div class="form-group">
+          <label for="fphone">Telefon</label>
+          <input type="tel" id="fphone" placeholder="+48 000 000 000" />
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="femail">Adres email</label>
+        <input type="email" id="femail" placeholder="anna@example.com" />
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="ftype">Rodzaj wydarzenia</label>
+          <select id="ftype">
+            <option value="" disabled selected>Wybierz...</option>
+            <option>Wesele</option>
+            <option>Urodziny</option>
+            <option>Jubileusz</option>
+            <option>Chrzciny</option>
+            <option>Event firmowy</option>
+            <option>Baby shower</option>
+            <option>Studniówki</option>
+            <option>Bale na studiach</option>
+            <option>Targi tematyczne</option>
+            <option>Inne</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="fdate">Data wydarzenia</label>
+          <input type="date" id="fdate" />
+        </div>
+      </div>
+
+      <div class="form-group">
+        <span class="check-group-label">Interesujące atrakcje <span class="check-hint">(zaznacz wszystkie)</span></span>
+        <div class="check-grid" id="attr-grid">
+
+          <div class="check-item" id="ci-budka" onclick="toggleAttr(this)">
+            <span class="check-box"><i class="fas fa-check"></i></span>
+            <span class="check-label">Londyńska Budka Życzeń</span>
+          </div>
+          <div class="check-item" onclick="toggleAttr(this)">
+            <span class="check-box"><i class="fas fa-check"></i></span>
+            <span class="check-label">FotoBox „Magazyn"</span>
+          </div>
+          <div class="check-item" onclick="toggleAttr(this)">
+            <span class="check-box"><i class="fas fa-check"></i></span>
+            <span class="check-label">Telefon życzeń + minibudka</span>
+          </div>
+          <div class="check-item" onclick="toggleAttr(this)">
+            <span class="check-box"><i class="fas fa-check"></i></span>
+            <span class="check-label">Telefon życzeń</span>
+          </div>
+          <div class="check-item" id="ci-neon" onclick="toggleAttr(this); toggleNeon()">
+            <span class="check-box"><i class="fas fa-check"></i></span>
+            <span class="check-label">Neon dekoracyjny</span>
+          </div>
+
+          <div class="neon-submenu" id="neon-sub">
+            <span class="neon-submenu-lbl"><i class="fas fa-lightbulb" style="margin-right:.4rem;color:var(--gold)"></i>Wybierz napis neonu</span>
+            <div class="neon-options">
+              <div class="neon-item" onclick="toggleAttr(this)">
+                <span class="check-box"><i class="fas fa-check"></i></span>
+                <span class="check-label">„Zapisani sobie w gwiazdach"</span>
+              </div>
+              <div class="neon-item" onclick="toggleAttr(this)">
+                <span class="check-box"><i class="fas fa-check"></i></span>
+                <span class="check-label">„I will always choose You"</span>
+              </div>
+              <div class="neon-item" onclick="toggleAttr(this)">
+                <span class="check-box"><i class="fas fa-check"></i></span>
+                <span class="check-label">„P.S. Kocham Cię"</span>
+              </div>
+              <div class="neon-item" onclick="toggleAttr(this)">
+                <span class="check-box"><i class="fas fa-check"></i></span>
+                <span class="check-label">„Zabrała mi wszystko, nawet nazwisko"</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="check-item" onclick="toggleAttr(this)">
+            <span class="check-box"><i class="fas fa-check"></i></span>
+            <span class="check-label">Napis LOVE klasyczny</span>
+          </div>
+          <div class="check-item" onclick="toggleAttr(this)">
+            <span class="check-box"><i class="fas fa-check"></i></span>
+            <span class="check-label">Podświetlane cyfry 1 i 8</span>
+          </div>
+          <div class="check-item" onclick="toggleAttr(this)">
+            <span class="check-box"><i class="fas fa-check"></i></span>
+            <span class="check-label">Ścianka Polaroid</span>
+          </div>
+          <div class="check-item" onclick="toggleAttr(this)">
+            <span class="check-box"><i class="fas fa-check"></i></span>
+            <span class="check-label">Wytwornica baniek</span>
+          </div>
+          <div class="check-item" onclick="toggleAttr(this)">
+            <span class="check-box"><i class="fas fa-check"></i></span>
+            <span class="check-label">Lustro dekoracyjne</span>
+          </div>
+          <div class="check-item" onclick="toggleAttr(this)">
+            <span class="check-box"><i class="fas fa-check"></i></span>
+            <span class="check-label">Drewniana foto budka</span>
+          </div>
+          <div class="check-item" onclick="toggleAttr(this)">
+            <span class="check-box"><i class="fas fa-check"></i></span>
+            <span class="check-label">Manekin</span>
+          </div>
+          <div class="check-item" onclick="toggleAttr(this)">
+            <span class="check-box"><i class="fas fa-check"></i></span>
+            <span class="check-label">Pakiet (napisz w wiadomości który)</span>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="form-group" style="margin-top:2rem;">
+        <label for="fmsg">Wiadomość (opcjonalnie)</label>
+        <textarea id="fmsg" placeholder="Opowiedz nam więcej — lokalizacja, liczba gości, motyw przewodni..."></textarea>
+      </div>
+
+      <p class="form-note">Odpowiadamy w ciągu <em>24 godzin</em>. Możesz też napisać bezpośrednio na Instagramie — często odpowiadamy jeszcze szybciej.</p>
+
+      <button class="btn-submit" id="btn-submit" onclick="submitForm()">
+        <span id="btn-text">Wyślij zapytanie</span>
+        <span id="btn-spinner" style="display:none"><i class="fas fa-circle-notch fa-spin"></i> Wysyłanie...</span>
+      </button>
+
+      <p id="err-server" style="display:none;margin-top:14px;font-size:13px;color:#d93025;text-align:center"></p>
+    </div>
+
+    <div class="form-success" id="form-success">
+      <i class="fas fa-check-circle"></i>
+      <h3>Wiadomość wysłana!</h3>
+      <p>Dziękujemy za zapytanie. Odezwiemy się w ciągu 24 godzin na podany adres email lub numer telefonu.</p>
+    </div>
+  </div>
+
+</section>
+
+<!-- ── FOOTER ── -->
+<footer>
+    <div class="footer-grid">
+        <div class="footer-brand">
+            <span class="logo-text">Lumana<span>.</span></span>
+            <p class="footer-tagline">Premium wynajem sprzętu eventowego dla wymagających klientów. Tworzymy magiczne chwile.</p>
+            <div class="footer-social">
+                <a href="#" class="social-btn"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social-btn"><i class="fab fa-tiktok"></i></a>
+            </div>
+        </div>
+        <div class="footer-col">
+            <h4>Oferta</h4>
+            <ul>
+                <li><a href="index.html#catalog">Katalog produktów</a></li>
+                <li><a href="sets.html">Pakiety weselne</a></li>
+                <li><a href="prices.html">Cennik</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>Firma</h4>
+            <ul>
+                <li><a href="about.html">O nas</a></li>
+                <li><a href="realizations.html">Realizacje</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>Kontakt</h4>
+            <ul>
+                <li><a>kontakt@lumanaevents.pl</a></li>
+                <li><a href="#">Instagram DM</a></li>
+                <li><a href="contact.html#form-content">Formularz zapytania</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <span>© 2026 Lumana Events. Wszelkie prawa zastrzeżone.</span>
+        <span><a href="#">Polityka prywatności</a> · <a href="#">Regulamin</a></span>
+    </div>
+</footer>
+
+<script src="/js/contact.js"></script>  
+</body>
+</html>

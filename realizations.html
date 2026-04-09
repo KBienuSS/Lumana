@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="../images/icon.png">
+  <title>Realizacje — Lumana Events</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Outfit:wght@200;300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="./css/global.css" />
+  <link rel="stylesheet" href="./css/realizations_style.css" />
+</head>
+<body>
+
+<!-- ── HEADER ── -->
+<header id="header">
+    <a href="index.html"><img src="../images/logo1.png" alt="Lumana Events" class="logo-img" /></a>
+    <nav>
+        <ul>
+            <li><a href="about.html">O nas</a></li>
+            <li><a href="realizations.html">Realizacje</a></li>
+            <li><a href="index.html#catalog">Katalog</a></li>
+            <li><a href="sets.html">Pakiety</a></li>
+            <li><a href="prices.html">Cennik</a></li>
+            <li><a href="rules.html">Zasady rezerwacji</a></li>
+            <li><a href="contact.html" class="nav-cta">Kontakt</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="page-hero">
+  <div class="hero-grain"></div>
+  <div class="hero-glow"></div>
+  <div class="hdl hdl-1"></div><div class="hdl hdl-2"></div>
+  <div class="hdl hdl-3"></div><div class="hdl hdl-4"></div>
+  <p class="page-hero-tag">Lumana Events · Portfolio</p>
+  <h1>Nasze <em>Realizacje</em></h1>
+  <p class="page-hero-sub">Każde wydarzenie to osobna historia. Przeglądaj nasze realizacje i pozwól, by zainspirować Cię do stworzenia własnej.</p>
+</section>
+
+<!-- COMING SOON -->
+<section class="coming-soon-section">
+  <div class="coming-soon-inner reveal">
+    <div class="cs-icon">
+      <i class="fas fa-camera-retro"></i>
+    </div>
+    <p class="cs-label">Portfolio</p>
+    <h2 class="cs-heading">Już <em>wkrótce</em></h2>
+    <p class="cs-text">Pracujemy nad galerią naszych realizacji. Wróć niebawem, aby zobaczyć najpiękniejsze momenty, które pomogliśmy tworzyć.</p>
+    <div class="cs-divider"></div>
+    <p class="cs-cta-text">W międzyczasie zapraszamy do kontaktu lub przeglądania naszej oferty.</p>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <h2>Twoje wydarzenie może być <em>następne</em></h2>
+  <p>Dołącz do grona naszych zadowolonych klientów i stwórzmy razem coś niezapomnianego.</p>
+  <div class="cta-btns">
+    <a href="contact.html#form-content" class="btn-gold">Zarezerwuj termin</a>
+    <a href="index.html#catalog" class="btn-ghost">Zobacz katalog</a>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer>
+    <div class="footer-grid">
+        <div class="footer-brand">
+            <span class="logo-text">Lumana<span>.</span></span>
+            <p class="footer-tagline">Premium wynajem sprzętu eventowego dla wymagających klientów. Tworzymy magiczne chwile.</p>
+            <div class="footer-social">
+                <a href="#" class="social-btn"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social-btn"><i class="fab fa-tiktok"></i></a>
+            </div>
+        </div>
+        <div class="footer-col">
+            <h4>Oferta</h4>
+            <ul>
+                <li><a href="index.html#catalog">Katalog produktów</a></li>
+                <li><a href="sets.html">Pakiety weselne</a></li>
+                <li><a href="prices.html">Cennik</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>Firma</h4>
+            <ul>
+                <li><a href="about.html">O nas</a></li>
+                <li><a href="realizations.html">Realizacje</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>Kontakt</h4>
+            <ul>
+                <li><a>kontakt@lumanaevents.pl</a></li>
+                <li><a href="#">Instagram DM</a></li>
+                <li><a href="contact.html#form-content">Formularz zapytania</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <span>© 2026 Lumana Events. Wszelkie prawa zastrzeżone.</span>
+        <span><a href="#">Polityka prywatności</a> · <a href="#">Regulamin</a></span>
+    </div>
+</footer>
+
+<script>
+  // Header
+  var hdr = document.getElementById('header');
+  window.addEventListener('scroll', function() {
+    hdr.classList.toggle('scrolled', window.scrollY > 60);
+  });
+
+  // Reveal
+  var io = new IntersectionObserver(function(entries) {
+    entries.forEach(function(e) {
+      if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); }
+    });
+  }, { threshold: 0 });
+  document.querySelectorAll('.reveal').forEach(function(el) { io.observe(el); });
+</script>
+
+</body>
+</html>

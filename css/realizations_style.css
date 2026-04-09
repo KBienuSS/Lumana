@@ -1,0 +1,254 @@
+/* ── ANIMATION (realizations-specific) ── */
+@keyframes pulse {
+    0%, 100% { opacity: 0.4; transform: scale(1); }
+    50%       { opacity: 0.7; transform: scale(1.08); }
+}
+
+/* ── HERO ── */
+.page-hero {
+    min-height: 60vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    text-align: center;
+    padding: 10rem 5vw 5rem;
+    position: relative;
+    overflow: hidden;
+    background: var(--cream);
+}
+
+.hero-grain {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+    opacity: 0.06;
+}
+
+.hero-glow {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 700px;
+    height: 300px;
+    background: radial-gradient(ellipse, rgba(201, 168, 76, 0.15) 0%, transparent 70%);
+    pointer-events: none;
+}
+
+/* hdl — inne wymiary niż w global */
+.hdl-1 { width: 1px; height: 120px; top: 0; left: 22%;  animation: growDown  1.4s ease 0.3s both; }
+.hdl-2 { width: 1px; height: 80px;  top: 0; right: 18%; animation: growDown  1.4s ease 0.5s both; }
+.hdl-3 { height: 1px; width: 100px; bottom: 30%; left: 4%;  animation: growRight 1.2s ease 0.7s both; }
+.hdl-4 { height: 1px; width: 60px;  bottom: 22%; right: 6%; animation: growRight 1.2s ease 0.9s both; }
+
+.page-hero-tag {
+    font-size: 0.62rem;
+    letter-spacing: 0.5em;
+    text-transform: uppercase;
+    color: var(--gold);
+    opacity: 0;
+    animation: fadeUp 0.7s ease 0.2s forwards;
+    margin-bottom: 1.2rem;
+}
+
+.page-hero h1 {
+    font-family: var(--serif);
+    font-size: clamp(3.5rem, 7vw, 7rem);
+    font-weight: 300;
+    line-height: 1;
+    opacity: 0;
+    animation: fadeUp 0.9s ease 0.35s forwards;
+    color: var(--ink);
+}
+
+.page-hero h1 em {
+    font-style: italic;
+    color: var(--gold);
+}
+
+.page-hero-sub {
+    font-size: 0.9rem;
+    color: var(--smoke);
+    line-height: 1.8;
+    max-width: 480px;
+    margin-top: 1.4rem;
+    opacity: 0;
+    animation: fadeUp 0.8s ease 0.55s forwards;
+}
+
+/* ── COMING SOON ── */
+.coming-soon-section {
+    padding: 8rem 5vw 10rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--cream);
+    position: relative;
+}
+
+.coming-soon-section::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse 80% 60% at 50% 50%, rgba(201, 168, 76, 0.06) 0%, transparent 70%);
+    pointer-events: none;
+}
+
+.coming-soon-inner {
+    max-width: 560px;
+    width: 100%;
+    text-align: center;
+    border: 1px solid var(--border);
+    padding: 4rem 3.5rem;
+    background: white;
+    position: relative;
+}
+
+.coming-soon-inner::before,
+.coming-soon-inner::after {
+    content: '';
+    position: absolute;
+    width: 28px;
+    height: 28px;
+    border-color: var(--gold);
+    border-style: solid;
+    opacity: 0.5;
+}
+
+.coming-soon-inner::before { top: -1px; left: -1px; border-width: 1px 0 0 1px; }
+.coming-soon-inner::after  { bottom: -1px; right: -1px; border-width: 0 1px 1px 0; }
+
+.cs-icon {
+    width: 64px;
+    height: 64px;
+    border: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 2rem;
+    color: var(--gold);
+    font-size: 1.4rem;
+    animation: pulse 3s ease-in-out infinite;
+}
+
+.cs-label {
+    font-size: 0.58rem;
+    letter-spacing: 0.45em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 0.8rem;
+}
+
+.cs-heading {
+    font-family: var(--serif);
+    font-size: clamp(2.2rem, 5vw, 3.4rem);
+    font-weight: 300;
+    color: var(--ink);
+    line-height: 1.1;
+    margin-bottom: 1.4rem;
+}
+
+.cs-heading em { font-style: italic; color: var(--gold); }
+
+.cs-text {
+    font-size: 0.85rem;
+    color: var(--smoke);
+    line-height: 1.9;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.cs-divider {
+    width: 40px;
+    height: 1px;
+    background: var(--border);
+    margin: 2rem auto;
+}
+
+.cs-cta-text {
+    font-size: 0.78rem;
+    color: var(--smoke);
+    line-height: 1.7;
+    margin-bottom: 2rem;
+}
+
+.cs-btns {
+    display: flex;
+    gap: 0.8rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* ── CTA ── */
+.cta-section {
+    background: linear-gradient(135deg, #1A1612, #2D2318, #1A1612);
+    padding: 7rem 8vw;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.cta-section::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 600px;
+    height: 400px;
+    background: radial-gradient(ellipse, rgba(201, 168, 76, 0.1), transparent 70%);
+    pointer-events: none;
+}
+
+.cta-section h2 {
+    font-family: var(--serif);
+    font-size: clamp(2rem, 4vw, 3.8rem);
+    font-weight: 300;
+    color: var(--cream);
+    line-height: 1.15;
+    margin-bottom: 1.2rem;
+}
+
+.cta-section h2 em { font-style: italic; color: var(--gold); }
+
+.cta-section p {
+    color: rgba(250, 247, 242, 0.5);
+    font-size: 0.88rem;
+    max-width: 440px;
+    margin: 0 auto 2.5rem;
+    line-height: 1.8;
+}
+
+.cta-btns {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.btn-ghost {
+    background: transparent;
+    color: rgba(250, 247, 242, 0.5);
+    border: 1px solid rgba(201, 168, 76, 0.3);
+    padding: 1rem 2.2rem;
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.3s;
+    display: inline-block;
+}
+
+.btn-ghost:hover { border-color: var(--gold); color: var(--gold); }
+
+/* ── MEDIA QUERIES ── */
+@media (max-width: 900px) {
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 580px) {
+    .coming-soon-inner { padding: 3rem 1.8rem; }
+    nav ul { gap: 1.2rem; }
+}

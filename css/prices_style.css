@@ -1,0 +1,319 @@
+/* ── REVEAL DELAYS (prices-specific — więcej niż w global) ── */
+.rd4  { transition-delay: 0.20s; }
+.rd5  { transition-delay: 0.25s; }
+.rd6  { transition-delay: 0.30s; }
+.rd7  { transition-delay: 0.35s; }
+.rd8  { transition-delay: 0.40s; }
+.rd9  { transition-delay: 0.45s; }
+.rd10 { transition-delay: 0.50s; }
+.rd11 { transition-delay: 0.55s; }
+.rd12 { transition-delay: 0.60s; }
+
+/* ── HERO ── */
+.page-hero {
+    min-height: 46vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 10rem 5vw 4rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.page-hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse 70% 60% at 50% 100%, rgba(201, 168, 76, 0.1) 0%, transparent 70%);
+    pointer-events: none;
+}
+
+.page-hero-tag {
+    font-size: 0.62rem;
+    letter-spacing: 0.45em;
+    text-transform: uppercase;
+    color: var(--gold);
+    opacity: 0;
+    animation: fadeUp 0.7s ease 0.2s forwards;
+    margin-bottom: 1.2rem;
+}
+
+.page-hero h1 {
+    font-family: var(--serif);
+    font-size: clamp(3rem, 6vw, 6rem);
+    font-weight: 300;
+    line-height: 1.05;
+    opacity: 0;
+    animation: fadeUp 0.8s ease 0.35s forwards;
+}
+
+.page-hero h1 em {
+    font-style: italic;
+    color: var(--gold);
+}
+
+.page-hero-sub {
+    font-size: 0.9rem;
+    color: var(--smoke);
+    line-height: 1.8;
+    max-width: 500px;
+    margin-top: 1.4rem;
+    opacity: 0;
+    animation: fadeUp 0.8s ease 0.5s forwards;
+}
+
+/* ── PRICING SECTION ── */
+.pricing-section {
+    padding: 5rem 5vw 8rem;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* ── TABLE HEADER ── */
+.table-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--border);
+}
+
+.table-tag {
+    font-size: 0.6rem;
+    letter-spacing: 0.4em;
+    text-transform: uppercase;
+    color: var(--gold);
+}
+
+.table-note {
+    font-size: 0.7rem;
+    color: var(--smoke);
+    letter-spacing: 0.05em;
+}
+
+/* ── PRICING TABLE ── */
+.pricing-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.pricing-table thead tr { background: var(--ink); }
+
+.pricing-table thead th {
+    padding: 1.1rem 1.6rem;
+    font-size: 0.6rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    font-weight: 400;
+    color: rgba(250, 247, 242, 0.5);
+    text-align: left;
+}
+
+.pricing-table thead th:last-child {
+    text-align: right;
+    color: var(--gold);
+}
+
+.pricing-table tbody tr {
+    border-bottom: 1px solid rgba(201, 168, 76, 0.08);
+    transition: background 0.25s;
+}
+
+.pricing-table tbody tr:hover { background: rgba(201, 168, 76, 0.04); }
+.pricing-table tbody tr:last-child { border-bottom: none; }
+.pricing-table td { padding: 1.1rem 1.6rem; vertical-align: middle; }
+
+.td-num {
+    font-family: var(--serif);
+    font-size: 0.75rem;
+    color: rgba(201, 168, 76, 0.4);
+    letter-spacing: 0.15em;
+    width: 3rem;
+}
+
+.td-name { font-size: 0.88rem; color: var(--ink-soft); line-height: 1.4; }
+.td-name strong { color: var(--ink); font-weight: 500; }
+
+.td-price { text-align: right; white-space: nowrap; }
+
+.price-amount {
+    font-family: var(--serif);
+    font-size: 1.5rem;
+    font-weight: 300;
+    color: var(--ink);
+    line-height: 1;
+}
+
+.price-currency {
+    font-size: 0.7rem;
+    color: var(--smoke);
+    margin-left: 0.2rem;
+}
+
+/* Featured row */
+.pricing-table tbody tr.featured { background: rgba(201, 168, 76, 0.05); }
+.pricing-table tbody tr.featured .price-amount { color: var(--gold); }
+
+.featured-badge {
+    display: inline-block;
+    font-size: 0.52rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    border: 1px solid var(--gold);
+    padding: 0.15rem 0.5rem;
+    margin-left: 0.7rem;
+    vertical-align: middle;
+}
+
+/* Alternating rows */
+.pricing-table tbody tr:nth-child(even) { background: rgba(255, 255, 255, 0.6); }
+.pricing-table tbody tr:nth-child(even):hover { background: rgba(201, 168, 76, 0.04); }
+.pricing-table tbody tr.featured:nth-child(even) { background: rgba(201, 168, 76, 0.05); }
+
+/* ── TRANSPORT INFO ── */
+.transport-info {
+    margin-top: 2.5rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.transport-card {
+    padding: 1.4rem 1.6rem;
+    background: var(--ink);
+    display: flex;
+    gap: 1rem;
+    align-items: flex-start;
+}
+
+.t-icon {
+    color: var(--gold);
+    font-size: 1rem;
+    margin-top: 0.1rem;
+    flex-shrink: 0;
+}
+
+.t-title {
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: rgba(250, 247, 242, 0.4);
+    margin-bottom: 0.35rem;
+}
+
+.t-value {
+    font-size: 0.9rem;
+    color: var(--cream);
+}
+
+.t-value em {
+    color: var(--gold);
+    font-style: normal;
+    font-weight: 500;
+}
+
+/* ── ACCESSORIES NOTE ── */
+.accessories-note {
+    margin-top: 3rem;
+    padding: 2rem 2.4rem;
+    background: white;
+    border: 4px solid black;
+    border-radius: 5px;
+    position: relative;
+    overflow: hidden;
+}
+
+.note-tag {
+    font-size: 0.8rem;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.note-tag i { font-size: 1.5rem; }
+
+.note-text {
+    font-family: var(--serif);
+    font-size: 1.2rem;
+    font-style: italic;
+    line-height: 1.75;
+    color: var(--ink-soft);
+}
+
+/* ── CTA ── */
+.cta-section {
+    background: linear-gradient(135deg, #1A1612, #2D2318, #1A1612);
+    padding: 6rem 8vw;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.cta-section::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(201, 168, 76, 0.1), transparent 70%);
+    pointer-events: none;
+}
+
+.cta-section h2 {
+    font-family: var(--serif);
+    font-size: clamp(2rem, 4vw, 3.8rem);
+    font-weight: 300;
+    color: var(--cream);
+    line-height: 1.15;
+    margin-bottom: 1.2rem;
+}
+
+.cta-section h2 em { font-style: italic; color: var(--gold); }
+
+.cta-section p {
+    color: rgba(250, 247, 242, 0.45);
+    font-size: 0.88rem;
+    max-width: 460px;
+    margin: 0 auto 2.5rem;
+    line-height: 1.8;
+}
+
+.cta-btns {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.btn-ghost {
+    background: transparent;
+    color: rgba(250, 247, 242, 0.6);
+    border: 1px solid rgba(201, 168, 76, 0.35);
+    padding: 1rem 2.2rem;
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.3s;
+    display: inline-block;
+}
+
+.btn-ghost:hover { border-color: var(--gold); color: var(--gold); }
+
+/* ── MEDIA QUERIES ── */
+@media (max-width: 700px) {
+    .transport-info { grid-template-columns: 1fr; }
+    .pricing-table td { padding: 0.9rem 1rem; }
+    .td-num { display: none; }
+    .price-amount { font-size: 1.2rem; }
+}
